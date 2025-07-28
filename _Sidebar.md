@@ -1,7 +1,12 @@
 # 📚 Wiki Navigation
 
-- [🏠 Home](Home)
-- [🧭 Overview](Overview)
-- [🛠️ Installations](Installation)
-- [📘 Tutorials](Tutorials)
-- [🧬 API Documentation](API_Documentation)
+## 🏁 Getting Started
+- [Home](Home)
+- [Overview](Overview)
+- [Installations](Installations)
+
+## 📖 Learn
+- [Tutorials](Tutorials)
+
+## 🧪 Reference
+- [API Documentation](API_Documentation)
