@@ -28,8 +28,9 @@ Below is a summary of functional modules available in the **v1\_dev\_mac** branc
 |[`uv_coverage/`](https://github.com/nitnerolf/exoMATISSE/blob/v1_dev_mac/OPTRA/uv_coverage/uv_coverage_readme.md)| UV-coverage toolkit to go further
 |[`phase_correction/`](https://github.com/nitnerolf/exoMATISSE/blob/v1_dev_mac/OPTRA/phase_correction/phase_correction_readme.mkd)| Computation and Comparison of models of air refractive index
 
+### API OPTRA 
 
-## op_pipeline.py
+## `op_pipeline.py`
 
 `op_sort_files`:
 
