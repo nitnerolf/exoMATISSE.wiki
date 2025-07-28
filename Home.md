@@ -15,7 +15,7 @@ Mettre exemple d'OPTRA et de SPEXTRA
 
 `exoMATISSE` is a free software distributed under CeCILL Licence
 
-For more details, see the [License](LICENSE)
+For more details, see the [License](https://github.com/nitnerolf/exoMATISSE/blob/main/LICENSE)
 
 ---
 ## Table of Contents
