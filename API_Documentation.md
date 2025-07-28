@@ -15,7 +15,7 @@ Below is a summary of functional modules available in the **v1\_dev\_mac** branc
 
 | Module | Description |
 |--------|-------------|
-| [`op_pipeline.py`](#op_pipelinepy) | automatize all the pipeline
+| [`op_pipeline.py`](#op_pipelinepy) | Main driver for the pipeline execution
 | [`op_rawdata.py`](#op_rawdatapy)   | Extract and Calibrate the raw datas
 [`op_corrflux.py`](#op_corrfluxpy) | Compute the Correlated Flux
 |[`op_vis.py`](#op_vispy) | Compute the squared visibility 
