@@ -15,7 +15,7 @@ Below is a summary of functional modules available in the **v1\_dev\_mac** branc
 
 | Module | Description |
 |--------|-------------|
-| [`op_pipeline.py`](#`op_pipeline.py`) | automatize all the pipeline
+| [`op_pipeline.py`](#op_pipeline.py) | automatize all the pipeline
 | [`op_rawdata.py`](#op_rawdata.py)   | Extract and Calibrate the raw datas
 [`op_corrflux.py`](#op_corrflux.py) | Compute the Correlated Flux
 |[`op_vis.py`](#op_vis.py) | Compute the squared visibility 
@@ -33,7 +33,7 @@ Below is a summary of functional modules available in the **v1\_dev\_mac** branc
 
 ### Core Processing
 
-### `op_pipeline.py`
+### op_pipeline.py
 
 `op_sort_files`:
 
