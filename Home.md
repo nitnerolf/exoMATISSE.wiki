@@ -1,7 +1,32 @@
-Welcome to the exoMATISSE wiki!
+# *Welcome to the exoMATISSE wiki!*
 
-[exoMATISSE code structure](exoMATISSE-code-structure)
+The exoMATISSE project aims at developing a new 100% python-based pipeline to reduce optical interferometer's data, especially [MATISSE](https://www.eso.org/sci/facilities/paranal/instruments/matisse.html)'s data.
 
-[Installation](Installing-OPTRA) and use of OPTRA
+It allows to create from the [ESO's Archive datas](https://archive.eso.org/cms.html), OIFITS files.
 
-Installation and use of SPEXTRA
+
+
+## A Few Examples  
+
+Mettre exemple d'OPTRA et de SPEXTRA
+
+
+## LICENSE
+
+`exoMATISSE` is a free software distributed under CeCILL Licence
+
+For more details, see the [License](LICENSE)
+
+---
+## Table of Contents
+
+* [Overview](Overview)
+* * Project Structure
+* [Installation](Installation)
+* * Dependancies
+* * Installation and use of OPTRA
+* * Installation and use of SPEXTRA
+* [Tutorials](Tutorials)
+* [Detailled API Documentation](API_Documentation)
+
+
