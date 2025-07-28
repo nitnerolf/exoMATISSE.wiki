@@ -2,6 +2,6 @@
 
 - [🏠 Home](Home)
 - [🧭 Overview](Overview)
-- [🛠️ Installations](Installations)
+- [🛠️ Installations](Installation)
 - [📘 Tutorials](Tutorials)
 - [🧬 API Documentation](API_Documentation)
