@@ -34,16 +34,19 @@ You will find under the Complete API Documentation for OPTRA
 
 ### `op_pipeline.py`
 
-`op_sort_files`:
+#### `op_sort_files`:
 
-Sort the files by there categoryand type
+Sort the files by their category and type
 
 *PARAMETERS*:
 
 * data_dir : directory of the data
 
+RETURN:
 
-`op_assign_sky`:
+* data_collection: dictionnary of the data sorted 
+
+#### `op_assign_sky`:
 
 Assign the closest skyfile to each exposure
 
@@ -51,7 +54,12 @@ Assign the closest skyfile to each exposure
 
 * data_collection : dictionnary of the sorted data
 
-`op_assign_bias`:
+RETURN:
+
+* data_collection: dictionnary of the data sorted with the matched sky added.
+
+
+#### `op_assign_bias`:
 
 Assign the bias to each exposusre
 
@@ -59,7 +67,12 @@ Assign the bias to each exposusre
 
 * data_collection : dictionnary of the sorted data
 
-`op_assign_flat`:
+RETURN:
+
+* None
+
+
+#### `op_assign_flat`:
 
 Assign the flat field map to each exposusre
 
@@ -67,7 +80,12 @@ Assign the flat field map to each exposusre
 
 * data_collection : dictionnary of the sorted data
 
-`op_assign_bpm`:
+RETURN:
+
+* None
+
+
+#### `op_assign_bpm`:
 
 Assign the bad pixel map to each exposusre
 
@@ -75,7 +93,12 @@ Assign the bad pixel map to each exposusre
 
 * data_collection : dictionnary of the sorted data
 
-***`op_compute_oifits`***:
+RETURN:
+
+* None
+
+
+#### ***`op_compute_oifits`***:
 
 Compute the correlated flux, the squared visibility from the raw files and store them in the oifits files
 
@@ -93,11 +116,14 @@ Compute the correlated flux, the squared visibility from the raw files and store
 * verbose=False : specify if you want to have all the logs printed 
 * plot=False : specify if you want the plots to appear 
 
+RETURN:
+
+* None (but OIFITS File generated)
 
 ---
 ### `op_rawdata.py`
 
-`op_interpolate_bad_pixels`:
+#### `op_interpolate_bad_pixels`:
 
 Interpolate the bad pixels 
 
@@ -110,7 +136,12 @@ Interpolate the bad pixels
 
 * verbose=False : specify if you want to have all the logs printed
 
-`op_load_bpm`:
+RETURN:
+
+* data: raw data corrected by the bad pixel
+* filtered_data: filter applied to the raw data
+
+#### `op_load_bpm`:
 
 Load the bad pixels map
 
@@ -122,7 +153,12 @@ Load the bad pixels map
 
 * verbose=False : specify if you want to have all the logs printed
 
-`op_apply_bpm`:
+RETURN:
+
+* bpm: bad Pixel Map
+
+
+#### `op_apply_bpm`:
 
 Apply the bad pixels map to the raw datas
 
@@ -135,7 +171,13 @@ Apply the bad pixels map to the raw datas
 
 * verbose=False : specify if you want to have all the logs printed
 
-`op_load_ffm`:
+RETURN:
+
+* rawdata : data corrected from the bad pixel 
+
+
+#### `op_load_ffm`:
+
 Load the flat field map
 
 *PARAMETERS*:
@@ -146,8 +188,12 @@ Load the flat field map
 
 * verbose=False : specify if you want to have all the logs printed
 
+RETURN:
 
-`op_apply_ffm`:
+* ffm : Flat Field Map
+
+
+#### `op_apply_ffm`:
 
 Apply the flat field map to the raw datas
 
@@ -160,7 +206,12 @@ Apply the flat field map to the raw datas
 
 * verbose=False : specify if you want to have all the logs printed
 
-`op_subtract_sky`:
+RETURN:
+
+* rawdata: data corrected from the ffm 
+
+
+#### `op_subtract_sky`:
 
 Substract the mean of the sky to the raw datas
 
@@ -174,7 +225,7 @@ Substract the mean of the sky to the raw datas
 * verbose=False : specify if you want to have all the logs printed
 * plot=False : specify if you want the plots to appear 
  
-`op_print_fits_structure`:
+#### `op_print_fits_structure`:
 
 Display the structure of a FITS file
 
@@ -183,7 +234,7 @@ Display the structure of a FITS file
 * fitsdata : datas from the raw files 
 
 
-`op_print_fits_header`:
+#### `op_print_fits_header`:
 
 Display the header of a FITS file
 
@@ -191,7 +242,7 @@ Display the header of a FITS file
 
 * fitsdata : datas from the raw files 
 
-`op_load_rawdata` :
+#### `op_load_rawdata` :
 
 Load the raw datas from the FITS files and store them
 
@@ -200,7 +251,7 @@ Load the raw datas from the FITS files and store them
 * filename : name of the FITS file
 
 
-***`op_loadAndCal_rawdata`***:
+#### ***`op_loadAndCal_rawdata`***:
 
 Load and Calibrate the raw datas from the FITS files 
 
@@ -217,7 +268,7 @@ Load and Calibrate the raw datas from the FITS files
 * verbose=False : specify if you want to have all the logs printed
 * plot=False : specify if you want the plots to appear 
 
-`_op_get_location`:
+#### `_op_get_location`:
 
 Get the location of the telescopes:
 
@@ -232,7 +283,7 @@ Get the location of the telescopes:
 * verbose=False : specify if you want to have all the logs printed
 
 
-`_op_calculate_uvw`:
+#### `_op_calculate_uvw`:
 
 Compute the uvw coordinates
 
@@ -243,7 +294,7 @@ Compute the uvw coordinates
 * loc: Location of Paranal
 
 
-`_op_positionsTelescope`:
+#### `_op_positionsTelescope`:
 
 Get the station of the telescopes
 
@@ -253,7 +304,7 @@ Get the station of the telescopes
 *  bvect: baseline vector of observation.
 *  loc: Location of Paranal
 
-`_op_get_baseVect`:
+#### `_op_get_baseVect`:
 
 get the baseline vector between 2 stations
 
@@ -269,7 +320,7 @@ get the baseline vector between 2 stations
 * delay = dict(): dictionnary to store the fix delay
 
 
-`_op_compute_baseVect`:
+#### `_op_compute_baseVect`:
 
 Extract all the baseline vector
 
@@ -282,7 +333,7 @@ Extract all the baseline vector
 
 *instrument = op_MATISSE_L: Instrument used (to get the scramble)
 
-***`op_compute_uv`***:
+#### ***`op_compute_uv`***:
 
 Compute the uv Coordinate corresponding to one FITS file.
 
@@ -297,7 +348,7 @@ Compute the uv Coordinate corresponding to one FITS file.
 *instrument = op_MATISSE_L: Instrument used (to get the scramble)
 
 
-***`op_uv_coverage`***
+#### ***`op_uv_coverage`***
 
 Generate the uv-coverage
 
@@ -314,7 +365,7 @@ Generate the uv-coverage
 ---
 ### `op_corrflux.py`
 
-`op_apodize`:
+#### `op_apodize`:
 
 Apodize the Calibrated data
 
@@ -322,7 +373,7 @@ Apodize the Calibrated data
 
 * data : Calibrated data
 
-`op_calc_fft`
+#### `op_calc_fft`
 
 Compute the Fast Fourier Transform of our datas
 
@@ -330,7 +381,7 @@ Compute the Fast Fourier Transform of our datas
 
 * data : Calibrated data
 
-`op_get_wlen`:
+#### `op_get_wlen`:
 
 Compute the wavelength:
 
@@ -340,7 +391,7 @@ Compute the wavelength:
 * rawdata : Calibrated data
 
 
-`op_get_peaks_position`:
+#### `op_get_peaks_position`:
 
 Extract the peaks position
 
@@ -352,7 +403,7 @@ Extract the peaks position
 
 *instrument = op_MATISSE_L: Instrument used 
 
-`op_extract_CF`:
+#### `op_extract_CF`:
 
 Compute the correlated Flux 
 
@@ -363,7 +414,7 @@ Compute the correlated Flux
 * peakswd: width of each peaks
 
 
-`op_demodulate`:
+#### `op_demodulate`:
 
 Demodulate MATISSE Fringes 
 
@@ -376,7 +427,7 @@ Demodulate MATISSE Fringes
 *cfin = 'CF': From which data in the dictionnary you demodulate.
 
 
-***`op_get_corrflux`***
+#### ***`op_get_corrflux`***
 
 Compute the Correlated Flux and apply all the phase correction from the Calibrated datas
 
@@ -386,7 +437,7 @@ Compute the Correlated Flux and apply all the phase correction from the Calibrat
 * shiftfile: Shift Map File
 
 
-`op_reorder_baselines`:
+#### `op_reorder_baselines`:
 
 Reorder the baselines ( Reorder based on the bcd)
 
@@ -398,7 +449,7 @@ Reorder the baselines ( Reorder based on the bcd)
 
 * cfin = 'CF_demod': From which data you reorder.
 
-`op_get_amb_conditions`:
+#### `op_get_amb_conditions`:
 
 Get the atmospheric conditions and the dPath
 
@@ -406,7 +457,7 @@ Get the atmospheric conditions and the dPath
 
 * data : correlated flux data
 
-`op_compute_nco2`
+#### `op_compute_nco2`
 
 Compute the Co2 concentration at Paranal in ppm
 
@@ -426,7 +477,7 @@ Compute the air refractive index
 * h : Relative humidity
 * N_CO2 : Co2 concentration (in ppm)
 
-`op_corr_n_air`
+#### `op_corr_n_air`
 
 Correct the air refractive index in the phase
 
@@ -441,7 +492,7 @@ Correct the air refractive index in the phase
 * cfin = 'CF_reord': From which data you correct the air refractive index.
 
 
-`op_get_piston_fft`
+#### `op_get_piston_fft`
 
 Compute the residual piston on the Correlated flux phase, via FFT method
 
@@ -453,7 +504,7 @@ Compute the residual piston on the Correlated flux phase, via FFT method
 
 * cfin = 'CF_Binned': From which data you get the piston.
 
-`op_corr_piston`
+#### `op_corr_piston`
 
 Correct the residual piston 
 
@@ -465,7 +516,7 @@ Correct the residual piston
 
 * cfin = 'CF_Binned': From which data you get the piston.
 
-`op_bin_data`:
+#### `op_bin_data`:
 
 Bin the data.
 
@@ -478,7 +529,7 @@ Bin the data.
 * binning = 5: Coefficient of binning
 * cfin = 'CF_achr_phase_corr': From which data you will bin.
 
-`op_get_error_vis`:
+#### `op_get_error_vis`:
 
 Extract the error of the correlated flux 
 
@@ -491,7 +542,7 @@ Extract the error of the correlated flux
 * cfin = 'CF_piston_corr2': From which data you get the error.
 
 
-`op_snr`
+#### `op_snr`
 
 Compute the snr thanks to the error computed before. 
 
@@ -504,7 +555,7 @@ Compute the snr thanks to the error computed before.
 * visPhiErr: Error on the Phase of the Correlated Flux 
 
 
-`op_snr_theory`:
+#### `op_snr_theory`:
 
 Compute the SNR based on a [semi theoretical](https://www.aanda.org/articles/aa/full_html/2022/03/aa41785-21/aa41785-21.html) value of the SNR.
 
@@ -516,7 +567,7 @@ Compute the SNR based on a [semi theoretical](https://www.aanda.org/articles/aa/
 
 * cfin = 'CF_Binned': From which data you get the piston.
 
-`op_mean_corrflux`:
+#### `op_mean_corrflux`:
 
 Extract the mean of the correlated flux.
 
@@ -535,7 +586,7 @@ Extract the mean of the correlated flux.
 ### `op_vis.py`
 
 
-`op_compute_vis_bias`
+#### `op_compute_vis_bias`
 
 Compute the bias of the visibility
 
@@ -543,7 +594,7 @@ Compute the bias of the visibility
 
 * data : correlated flux data
 
-`op_extract_simplevis2`
+#### `op_extract_simplevis2`
 
 extract the squared visibility
 
@@ -551,13 +602,15 @@ extract the squared visibility
 
 * data : correlated flux data
 
-`op_average_vis2`
+#### `op_average_vis2`
 
 extract the mean of the suared visibilty
 
-`op_correct_balance_simplevis2`
-`op_compute_vfactor`
-`op_correct_vfactor`
+#### `op_correct_balance_simplevis2`
+
+#### `op_compute_vfactor`
+
+#### `op_correct_vfactor`
 
 
 
@@ -579,7 +632,7 @@ extract the mean of the suared visibilty
 ---
 ### `op_oifits.py`
 
-`op_gen_oiarray`:
+#### `op_gen_oiarray`:
 
 Create the OI_ARRAY Table
 
@@ -587,7 +640,7 @@ Create the OI_ARRAY Table
 
 * data : correlated flux data
 
-`op_gen_oitarget`:
+#### `op_gen_oitarget`:
 
 Create the OI_TARGET Table
 
@@ -595,7 +648,7 @@ Create the OI_TARGET Table
 
 * data : correlated flux data
 
-`op_gen_oiwavelength`:
+#### `op_gen_oiwavelength`:
 
 Create the OI_WAVELENGTH Table
 
@@ -607,7 +660,7 @@ Create the OI_WAVELENGTH Table
 
 * wlen_fin = 'EFF_WAVE_Binned': Specify if the wlen is binned or not
 
-`op_gen_oivis`:
+#### `op_gen_oivis`:
 
 Create the OI_VIS Table
 
@@ -615,7 +668,7 @@ Create the OI_VIS Table
 
 * data : correlated flux data
 
-`op_gen_oivis2`:
+#### `op_gen_oivis2`:
 
 Create the OI_VIS2 Table
 
@@ -623,7 +676,7 @@ Create the OI_VIS2 Table
 
 * data : squared visibilities data
 
-`op_write_oivis`:
+#### `op_write_oivis`:
 
 Create the OIFITS file and store the datas in it 
 
@@ -647,22 +700,14 @@ Create the OIFITS file and store the datas in it
 ### `op_instruments.py`
 
 
-
+---
 ## `/SPEXTRA/`
 
 ### Orbit Fitting
 
-- `prepare_astrometry.py`: prepares differential astrometry inputs
-- `astrometry_multiprocessing_realimagpoly.py`: orbital solver for planet detection
+### `prepare_astrometry.py`
 
-### Spectral Modeling
+### `astrometry_multiprocessing_realimagpoly.py`
 
-- `spectrometry_complex_nochi2.py`: spectral fit routine without chi² criterion
+### `spectrometry_complex_nochi2.py`: spectral fit routine without chi² criterion
 
-## Other Scripts
-
-- `/test/test_betaPic_*.py`: example scientific runs for specific systems
-
-All functions follow numpy array I/O conventions and include inline docstrings.
-
----
