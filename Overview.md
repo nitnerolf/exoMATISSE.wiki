@@ -6,7 +6,7 @@ The exoMATISSE project aims at developing a new 100% python-based pipeline to re
 ## Project Structure
 
 ```
-uv_coverage/
+exoMATISSE
 ├── OPTRA/               # python pipeline to reduce interferometric datasets
 ├── SPEXTRA/             # python package to extract exoplanet spectra obtained in the narrow off-axis mode of MATISSE
 ├── Paper_beta_pic_b/    # companion codes aimed at producing some of the figures and content of the article Houllé et al. (2024, submitted)
