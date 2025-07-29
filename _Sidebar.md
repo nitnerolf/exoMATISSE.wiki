@@ -3,7 +3,7 @@
 ## 🏁 Getting Started
 - [Home](Home)
 - [Overview](Overview)
-- [Installations](Installation)
+- [Installations](Installations)
 
 ## 📖 Learn
 - [Tutorials](Tutorials)
